@@ -1,0 +1,74 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 13px;
+  line-height: 1.35;
+  background: #ffffff;
+  color: #000000;
+  padding: 18px 20px;
+  max-width: 680px;
+}
+
+a {
+  color: #000000;
+  text-decoration: underline;
+}
+
+a:hover {
+  background: #000000;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+header {
+  margin-bottom: 28px;
+}
+
+header nav {
+  display: inline;
+}
+
+header nav::before {
+  content: "[";
+}
+
+header nav::after {
+  content: "]";
+}
+
+header nav a {
+  margin-left: 4px;
+  margin-right: 4px;
+}
+
+.exhibition-list {
+  list-style: none;
+}
+
+.exhibition-list li {
+  display: inline;
+}
+
+.exhibition-list li::after {
+  content: " \2014 ";
+}
+
+.exhibition-list li:last-child::after {
+  content: "";
+}
+
+.post-heading {
+  margin-bottom: 18px;
+  font-size: 13px;
+  font-weight: normal;
+}
+
+.post-image {
+  width: 100%;
+  display: block;
+}
