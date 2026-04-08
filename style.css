@@ -15,20 +15,20 @@ body {
   font-family: "FiraSansExtraCondensed", "Courier New", Courier, monospace;
   font-size: 31px;
   line-height: 1.35;
-  background: #ffffff;
-  color: #000000;
+  background: #1c1c1c;
+  color: #d6d0c4;
   padding: 18px 20px;
   max-width: 680px;
 }
 
 a {
-  color: #000000;
+  color: #e8b84b;
   text-decoration: underline;
 }
 
 a:hover {
-  background: #000000;
-  color: #ffffff;
+  background: #e8b84b;
+  color: #1c1c1c;
   text-decoration: none;
 }
 
