@@ -1,3 +1,10 @@
+@font-face {
+  font-family: "FiraSansExtraCondensed";
+  src: url("media/fonts/FiraSansExtraCondensed-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+}
+
 *, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
@@ -5,8 +12,8 @@
 }
 
 body {
-  font-family: "Courier New", Courier, monospace;
-  font-size: 13px;
+  font-family: "FiraSansExtraCondensed", "Courier New", Courier, monospace;
+  font-size: 31px;
   line-height: 1.35;
   background: #ffffff;
   color: #000000;
